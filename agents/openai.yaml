@@ -1,0 +1,4 @@
+interface:
+  display_name: "原片板书复习 PDF"
+  short_description: "按授课顺序提取视频原帧，保留板书，重写例题并核验横版复习 PDF"
+  default_prompt: "用 $video-review-pdf 把这门课按原视频顺序整理成横版纯图片 PDF，保留原板书，重写并核对例题。"
