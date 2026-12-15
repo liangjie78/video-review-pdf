@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="368" viewBox="0 0 1200 368">
+<title>原片板书如何变成复习页</title>
+<desc>两页上半部保留相同的求导公式和题目，右边下半部补上代入指数的步骤。</desc>
+<rect width="1200" height="368" rx="24" fill="#112c30"/>
+<g font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="600">
+<text x="54" y="60" fill="#fffaf0">原片板书</text>
+<text x="694" y="60" fill="#9be7c8">复习页</text>
+<path d="M567 204h62m-22-22 22 22-22 22" fill="none" stroke="#9be7c8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="36" y="84" width="486" height="252" rx="16" fill="#fffaf0"/>
+<rect x="678" y="84" width="486" height="252" rx="16" fill="#fffaf0"/>
+<path d="M678 220H1164V320Q1164 336 1148 336H694Q678 336 678 320Z" fill="#ccf3df"/>
+<g font-family="Georgia,serif" font-size="42" font-style="italic" fill="#112c30">
+<text x="72" y="142">(xⁿ)′ = n xⁿ⁻¹</text><text x="714" y="142">(xⁿ)′ = n xⁿ⁻¹</text>
+<text x="72" y="197">f(x) = x⁴</text><text x="714" y="197">f(x) = x⁴</text>
+<text x="72" y="289">f ′(x) = 4x³</text>
+<text x="714" y="265">n = 4</text><text x="714" y="316">f ′(x) = 4x⁴⁻¹ = 4x³</text>
+</g>
+<path d="M36 220H522M678 220H1164" stroke="#427867" stroke-width="2" stroke-dasharray="8 8"/>
+<g fill="#175c4d"><text x="1040" y="143">保留</text><text x="1040" y="263">补全</text></g>
+</g></svg>
